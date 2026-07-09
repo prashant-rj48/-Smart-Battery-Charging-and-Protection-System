@@ -1,4 +1,4 @@
-# -Smart-Battery-Charging-and-Protection-System
+# Smart-Battery-Charging-and-Protection-System
 ### STM32 F439ZI Nucleo + VEGA Aries V3
 
 A dual-board Battery Management System featuring smart charging control, real-time State of Charge (SOC) estimation, thermal protection, and an LCD display interface.
